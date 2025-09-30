@@ -120,7 +120,7 @@ http://localhost:8005/docs
 🏗 Архитектура
 text
 
-crypto-password-manager/
+CryptoMG/
 ```bash
 ├── server/                 # FastAPI сервер
 │   ├── main.py             # Основное приложение
