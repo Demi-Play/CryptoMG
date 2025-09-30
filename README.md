@@ -121,16 +121,18 @@ http://localhost:8005/docs
 text
 
 crypto-password-manager/
-├── backend/                 # FastAPI сервер
+```bash
+├── server/                 # FastAPI сервер
 │   ├── main.py             # Основное приложение
 │   ├── database.py         # Модели и подключение БД
 │   ├── models.py           # Pydantic схемы
 │   └── crypt_func.py       # Функции шифрования
-├── frontend/               # Desktop приложение
+├── desktop/               # Desktop приложение
 │   ├── main.py             # Основной UI
 │   ├── api_client.py       # Клиент для API
 │   └── ui_components.py    # Компоненты интерфейса
 └── requirements.txt        # Зависимости
+```
 
 🔐 Принципы безопасности
 Шифрование данных
