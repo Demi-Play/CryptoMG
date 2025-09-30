@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "salt": "WmzN6DBiRh6G396q4FgZKydC7sr6ZnAPACp5XWH9xhM=",
+  "encrypted_data_key": "vS3VBOgfjqH5AgpGL89xLpYTO0ZQlSmCbsD3P+Jb1kY=",
+  "key_iv": "5gk0FEenDXpmLaSf",
+  "key_auth_tag": "eFvQbpHEdQKt2Sa6RSsn4Q==",
+  "data_iv": "xglqi1ox4ptWuM5H",
+  "data_auth_tag": "0LlFjr89mcydM5jvyMIgqQ==",
+  "encrypted_data": "QgM0uRxuQYEFWlfrU1kRfpTKRPfMx8fm3o6sH53tvb0yLPysTPR/x95XjoY8dpkW1GjZMcCgv9rCCreJ5KBWNV3kC3FLagSn9foilbn+Wv8kQrZySUJcQIKXFaw3XZUiAVHn91sNEKEV+VuV1Jg3ejwzqWGOmZrlEKk5YiMVVxdHVw1iMM2F9AwsOd9zfLaNIdB3Wi8CjPlKwboiaU9qzloCUGnwDFr8byxJMAJYlt8KzJYJCij5vNfxqwuyEUMENCK57PVsGHjNfnLW22CYChNhcmGTCqHNqbKZav5iynwGJA6RLDn8fzRLDq5UUPqF16BKJyklBDeN+y0Ze/AYtWt14Zy/wcwnvyBwVx6rdOWD1mF66RDeh0/5deMhNpx1/XdvS2oMwm6MeVrbSzT+M3SJ8XO8TJHasjSqPHwriyXzO9xykVil3ZKjSU7EyTfhD3UWIHD3wOFyfwYcAc4A5f8G7ceBmyaLsw6hGetee94RAJka+nlMzhb1KPKj98XTjNw/a6lAi93SKbNBGm+4b7uCTGiDBXy2mjU7k+9HxXy+WEuez7/kqEeK3nij1gw0VfSbNuv1S3iZi7nOwak=",
+  "kdf_iterations": 100000
+}

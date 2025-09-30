@@ -1,0 +1,7 @@
+cryptography
+typing
+pydantic
+sqlalchemy
+fastapi
+uvicorn
+python-multipart
